@@ -1,12 +1,1 @@
-{
-  "name": "Dungeon Hunter",
-  "short_name": "Dungeon Hunter",
-  "description": "アニメ調ファンタジーのダンジョン探索アクションRPG",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "any",
-  "background_color": "#0b1017",
-  "theme_color": "#10151c",
-  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
-}
+{"name":"Dungeon Hunter Anime Edition","short_name":"Dungeon Hunter","start_url":"./","display":"standalone","background_color":"#0b1017","theme_color":"#10151c","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
